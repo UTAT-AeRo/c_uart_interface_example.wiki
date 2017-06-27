@@ -1,4 +1,4 @@
-Make sure that the TELEM2 transfer of data is enabled through MissionPlanner > Config/Tuning > Full Parameter List:
+Make sure that the TELEM2 transfer of data is enabled through `MissionPlanner > Config/Tuning > Full Parameter List`:
 * SR2_ADSB: 5
 * SR2_EXT_STAT: 10
 * SR2_EXTRA1: 10
